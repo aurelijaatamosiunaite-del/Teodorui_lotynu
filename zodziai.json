@@ -1,6 +1,129 @@
 {
   "listen": [
     {
+      "titel": "Lektion 4: zweite Liste",
+      "woerter": [
+        {
+          "a": "tē",
+          "h": "Akk.",
+          "b": [
+            "dich"
+          ]
+        },
+        {
+          "a": "certē",
+          "h": "Adv.",
+          "b": [
+            "gewiss",
+            "sicherlich"
+          ]
+        },
+        {
+          "a": "complēre",
+          "g": "e-Konj.",
+          "b": [
+            "anfüllen",
+            "erfüllen"
+          ]
+        },
+        {
+          "a": "complet",
+          "g": "e-Konj.",
+          "b": [
+            "er/sie/es füllt an",
+            "er/sie/es erfüllt"
+          ]
+        },
+        {
+          "a": "senex, senem",
+          "h": "m.",
+          "g": "kons. Dekl.",
+          "b": [
+            "Greis",
+            "alter Mann"
+          ]
+        },
+        {
+          "a": "vīnum",
+          "h": "n.",
+          "g": "o-Dekl.",
+          "b": [
+            "Wein"
+          ]
+        },
+        {
+          "a": "sūmere",
+          "g": "kons. Konj.",
+          "b": [
+            "nehmen"
+          ]
+        },
+        {
+          "a": "sūmit",
+          "g": "kons. Konj.",
+          "b": [
+            "er/sie/es nimmt"
+          ]
+        },
+        {
+          "a": "prō",
+          "h": "Präp. m. Abl.",
+          "b": [
+            "anstelle von",
+            "für",
+            "vor"
+          ]
+        },
+        {
+          "a": "pecūnia",
+          "h": "f.",
+          "g": "a-Dekl.",
+          "b": [
+            "Geld",
+            "Vermögen"
+          ]
+        },
+        {
+          "a": "fūr, fūrem",
+          "h": "m.",
+          "g": "kons. Dekl.",
+          "b": [
+            "Dieb"
+          ]
+        },
+        {
+          "a": "tantum",
+          "h": "nachgestellt",
+          "b": [
+            "nur"
+          ]
+        },
+        {
+          "a": "numquam",
+          "h": "Adv.",
+          "b": [
+            "niemals"
+          ]
+        },
+        {
+          "a": "uxor, uxōrem",
+          "h": "f.",
+          "g": "kons. Dekl.",
+          "b": [
+            "Ehefrau"
+          ]
+        },
+        {
+          "a": "adulēscēns, adulēscentem",
+          "h": "m.",
+          "g": "gem. Dekl.",
+          "b": [
+            "junger Mann"
+          ]
+        }
+      ]
+    },
+    {
       "titel": "Lektion 4",
       "woerter": [
         {
