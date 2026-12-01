@@ -1,6 +1,107 @@
 {
   "listen": [
     {
+      "titel": "Lektion 5: erste Liste",
+      "woerter": [
+        {
+          "a": "cōnsistere",
+          "g": "kons. Konj.",
+          "b": [
+            "haltmachen",
+            "sich aufstellen",
+            "stehen bleiben"
+          ]
+        },
+        {
+          "a": "cōnsistō",
+          "g": "kons. Konj.",
+          "b": [
+            "ich mache halt",
+            "ich stelle mich auf",
+            "ich bleibe stehen"
+          ]
+        },
+        {
+          "a": "dubitāre",
+          "h": "m. Inf.",
+          "g": "a-Konj.",
+          "b": [
+            "zögern"
+          ]
+        },
+        {
+          "a": "dubitō",
+          "h": "m. Inf.",
+          "g": "a-Konj.",
+          "b": [
+            "ich zögere"
+          ]
+        },
+        {
+          "a": "respondēre",
+          "g": "e-Konj.",
+          "b": [
+            "antworten"
+          ]
+        },
+        {
+          "a": "respondeō",
+          "g": "e-Konj.",
+          "b": [
+            "ich antworte"
+          ]
+        },
+        {
+          "a": "undique",
+          "h": "Adv.",
+          "b": [
+            "von allen Seiten"
+          ]
+        },
+        {
+          "a": "circum",
+          "h": "Präp. m. Akk.",
+          "b": [
+            "um … herum",
+            "rings um"
+          ]
+        },
+        {
+          "a": "nūntius",
+          "h": "m.",
+          "g": "o-Dekl.",
+          "b": [
+            "Bote",
+            "Nachricht"
+          ]
+        },
+        {
+          "a": "victōria",
+          "h": "f.",
+          "g": "a-Dekl.",
+          "b": [
+            "Sieg"
+          ]
+        },
+        {
+          "a": "nūntiāre",
+          "g": "a-Konj.",
+          "b": [
+            "melden",
+            "verkünden"
+          ]
+        },
+        {
+          "a": "nūntiō",
+          "g": "a-Konj.",
+          "b": [
+            "ich melde",
+            "ich verkünde"
+          ]
+        }
+      ]
+    },
+    {
       "titel": "Lektion 4: zweite Liste",
       "woerter": [
         {
