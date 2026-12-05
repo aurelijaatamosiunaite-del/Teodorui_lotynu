@@ -1,6 +1,112 @@
 {
   "listen": [
     {
+      "titel": "Lektion 5: zweite Liste",
+      "woerter": [
+        {
+          "a": "ē / ex",
+          "h": "Präp. m. Abl.",
+          "b": [
+            "aus",
+            "von … her"
+          ]
+        },
+        {
+          "a": "repente",
+          "h": "Adv.",
+          "b": [
+            "plötzlich"
+          ]
+        },
+        {
+          "a": "cōnsul, cōnsulem",
+          "h": "m.",
+          "g": "kons. Dekl.",
+          "b": [
+            "Konsul"
+          ]
+        },
+        {
+          "a": "lictor, lictōrem",
+          "h": "m.",
+          "g": "kons. Dekl.",
+          "b": [
+            "Liktor"
+          ]
+        },
+        {
+          "a": "palam",
+          "h": "Adv.",
+          "b": [
+            "bekannt",
+            "in der Öffentlichkeit"
+          ]
+        },
+        {
+          "a": "gaudēre",
+          "h": "m. Abl. – über etw.",
+          "g": "e-Konj.",
+          "b": [
+            "sich freuen"
+          ]
+        },
+        {
+          "a": "gaudeō",
+          "h": "m. Abl. – über etw.",
+          "g": "e-Konj.",
+          "b": [
+            "ich freue mich"
+          ]
+        },
+        {
+          "a": "licet",
+          "g": "e-Konj.",
+          "b": [
+            "es ist erlaubt",
+            "es ist möglich"
+          ]
+        },
+        {
+          "a": "quod",
+          "h": "Subj. m. Ind.",
+          "b": [
+            "dass",
+            "weil"
+          ]
+        },
+        {
+          "a": "iniūria",
+          "h": "f.",
+          "g": "a-Dekl.",
+          "b": [
+            "Unrecht",
+            "Beleidigung",
+            "Gewalttat"
+          ]
+        },
+        {
+          "a": "dolēre",
+          "h": "m. Abl. – über/wegen etw.",
+          "g": "e-Konj.",
+          "b": [
+            "bedauern",
+            "traurig sein",
+            "Schmerz empfinden"
+          ]
+        },
+        {
+          "a": "doleō",
+          "h": "m. Abl. – über/wegen etw.",
+          "g": "e-Konj.",
+          "b": [
+            "ich bedauere",
+            "ich bin traurig",
+            "ich empfinde Schmerz"
+          ]
+        }
+      ]
+    },
+    {
       "titel": "Lektion 5: erste Liste",
       "woerter": [
         {
